@@ -1,0 +1,189 @@
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* SECTIONS */
+section, article {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: #00509d;
+}
+
+/* ORDERED LIST */
+ol {
+    padding-left: 30px;
+}
+
+/* SQUARE BULLET POINTS */
+.exam-items {
+    list-style-type: square;
+    padding-left: 30px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* HELP DESK FORM */
+
+.helpdesk {
+    max-width: 750px;
+}
+
+.helpdesk form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.helpdesk input:not([type="radio"]):not([type="checkbox"]),
+.helpdesk select,
+.helpdesk textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.helpdesk input[type="radio"],
+.helpdesk input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.helpdesk button,
+.uneb-button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.helpdesk button:hover,
+.uneb-button:hover {
+    background-color: #00509d;
+}
+
+/* TIMETABLE DESIGN */
+
+.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.timetable caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #003366;
+    padding: 15px;
+}
+
+.timetable th,
+.timetable td {
+    border: 2px solid #003366;
+    padding: 14px;
+    text-align: center;
+}
+
+.timetable th {
+    background-color: #003366;
+    color: white;
+    font-weight: bold;
+}
+
+.timetable tbody tr:nth-child(even) {
+    background-color: #e6eef5;
+}
+
+.timetable tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+/* FULL WEBSITE BACKGROUND */
+
+body {
+    background-image:
+        linear-gradient(rgba(0, 20, 45, 0.72), rgba(0, 20, 45, 0.72)),
+        url("./images/exam-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MAKE CONTENT EASY TO READ */
+
+section,
+article {
+    background-color: rgba(255, 255, 255, 0.94);
+}
+
+main {
+    min-height: 70vh;
+}
+
+
+
